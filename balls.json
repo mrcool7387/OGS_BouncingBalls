@@ -1,0 +1,35 @@
+[
+    {
+        "id": 1,
+        "name": "Alex",
+        "color": "#ff5555",
+        "size": 30.0,
+        "velocity_x": -2.988765228211032e-118,
+        "velocity_y": -1.3999999780125176,
+        "speed": 1.0,
+        "bounce_strength_modifier": 0.9,
+        "points": 2982
+    },
+    {
+        "id": 2,
+        "name": "Paul",
+        "color": "#ffff55",
+        "size": 80.0,
+        "velocity_x": 4.219966997735687e-20,
+        "velocity_y": 1.0000006829193309,
+        "speed": 1.0,
+        "bounce_strength_modifier": 0.9,
+        "points": 253
+    },
+    {
+        "id": 3,
+        "name": "Alex",
+        "color": "#ff55ff",
+        "size": 40.0,
+        "velocity_x": -1.3064616615704339e-117,
+        "velocity_y": -0.19999997517913448,
+        "speed": 1.0,
+        "bounce_strength_modifier": 0.9,
+        "points": 3506
+    }
+]
